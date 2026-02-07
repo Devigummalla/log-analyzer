@@ -1,0 +1,12 @@
+2025-02-06 09:00:01 INFO  Server starting on port 8080
+2025-02-06 09:00:02 INFO  Loading environment variables
+2025-02-06 09:00:03 INFO  Connecting to database at 10.0.0.5:5432
+2025-02-06 09:00:08 ERROR Database connection timeout
+2025-02-06 09:00:09 WARN  Retrying database connection (attempt 1)
+2025-02-06 09:00:14 ERROR Database connection timeout
+2025-02-06 09:00:15 WARN  Retrying database connection (attempt 2)
+2025-02-06 09:00:20 ERROR Database connection timeout
+2025-02-06 09:00:21 ERROR Failed to establish database connection after retries
+2025-02-06 09:00:22 WARN  Falling back to read-only mode
+2025-02-06 09:00:25 ERROR Unable to write user session data
+2025-02-06 09:00:30 INFO  Shutting down server due to critical errors

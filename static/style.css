@@ -1,0 +1,53 @@
+:root{
+    --bg:#f6f8fb;
+    --card:#ffffff;
+    --muted:#64748b;
+    --accent:#3b82f6;
+    --accent-600:#2563eb;
+    --success:#10b981;
+    --radius:10px;
+}
+
+*{box-sizing:border-box}
+body{
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    background:var(--bg);
+    color:#0f172a;
+    margin:0;
+    -webkit-font-smoothing:antialiased;
+}
+
+.wrap{max-width:1100px;margin:0 auto;padding:20px}
+
+.site-header{background:linear-gradient(90deg,#ffffffcc, #f8fafc);border-bottom:1px solid #e6eef8}
+.site-header .wrap{display:flex;align-items:center;gap:16px;padding:18px}
+.brand{font-weight:700;font-size:18px;color:var(--accent-600)}
+.tag{font-size:13px;color:var(--muted)}
+
+.main-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start;padding:28px 20px}
+.panel{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+.panel h2{margin:0 0 8px 0;font-size:16px}
+.muted{color:var(--muted);font-size:13px}
+
+.dropzone{border:2px dashed #e6eef8;border-radius:8px;padding:28px;display:flex;align-items:center;justify-content:center;cursor:pointer;background:linear-gradient(180deg,#ffffff, #fbfdff)}
+.dropzone.dragover{border-color:var(--accent);box-shadow:0 6px 18px rgba(59,130,246,0.08)}
+.drop-inner{display:flex;flex-direction:column;align-items:center;gap:8px}
+.drop-text{font-weight:600;color:var(--accent-600)}
+.browse{color:var(--accent-600);cursor:pointer}
+.selected-file{font-size:13px;color:var(--muted)}
+
+.controls{display:flex;gap:10px;margin-top:14px}
+.btn{padding:10px 14px;border-radius:8px;border:1px solid transparent;background:#eef2ff;cursor:pointer;font-weight:600}
+.btn.primary{background:var(--accent);color:#fff}
+.btn:active{transform:translateY(1px)}
+
+.output{min-height:160px;white-space:pre-wrap;background:#f8fafc;padding:16px;border-radius:8px;border:1px solid #edf2f7;color:#0b1220}
+.output.empty{color:var(--muted);display:flex;align-items:center;justify-content:center}
+
+.result-actions{display:flex;gap:8px;margin-top:12px}
+
+.site-footer{padding:18px 0;font-size:13px;color:var(--muted);text-align:center}
+
+@media (max-width:880px){
+    .main-grid{grid-template-columns:1fr;}
+}

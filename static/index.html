@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>AI Log Analyzer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="wrap">
+        <div class="brand">AI Log Analyzer</div>
+        <div class="tag">AI-powered insights for your logs</div>
+    </div>
+</header>
+
+<main class="wrap main-grid">
+    <section class="panel upload-panel">
+        <h2>Upload Logs</h2>
+        <p class="muted">Drop a .log file here or click to select. Max file size depends on server limits.</p>
+
+        <div id="dropzone" class="dropzone">
+            <input type="file" id="logFile" accept=".log" hidden>
+            <div class="drop-inner">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3v12" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 7l4-4 4 4" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <div class="drop-text">Drop log file here or <label for="logFile" class="browse">browse</label></div>
+                <div id="selectedFile" class="selected-file muted">No file selected</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="analyzeBtn" class="btn primary">Analyze</button>
+            <button id="clearBtn" class="btn">Clear</button>
+        </div>
+    </section>
+
+    <section class="panel results-panel">
+        <h2>Analysis</h2>
+        <div id="output" class="output empty">No analysis yet</div>
+        <div class="result-actions">
+            <button id="copyBtn" class="btn" title="Copy analysis">Copy</button>
+            <button id="downloadBtn" class="btn" title="Download analysis">Download</button>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap muted">Logs remain on your server — check privacy settings in `app.py`.</div>
+</footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
